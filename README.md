@@ -7,7 +7,8 @@ refresh token, הרשאות לפי תפקידים ותפוגה אוטומטית.
 clientProject/
 ├── client/   # React 19 + TypeScript + Vite + React Query + React Router
 ├── server/   # FastAPI + SQLAlchemy + JWT (PyJWT) + Argon2
-└── PROMPTS.txt
+├── PROMPTS.txt
+└── PROJECT_GUIDE.md   # הסבר מלא על הפרויקט
 ```
 
 ## הפעלה מהירה
